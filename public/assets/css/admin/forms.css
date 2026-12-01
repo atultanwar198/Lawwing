@@ -1,0 +1,222 @@
+      /* form */
+      .form {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: clamp(18px, 3vw, 28px);
+        display: grid;
+        gap: 20px;
+        max-width: 900px;
+      }
+      .fields {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px 20px;
+      }
+      .field {
+        display: grid;
+        gap: 6px;
+        align-content: start;
+      }
+      .field.full {
+        grid-column: 1 / -1;
+      }
+      .field label,
+      .field .lab {
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      .field .hint {
+        color: var(--ink-3);
+        font-size: 0.82rem;
+      }
+      .check {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 500;
+        cursor: pointer;
+      }
+      .check input {
+        width: 18px;
+        height: 18px;
+        accent-color: var(--maroon);
+      }
+      @media (max-width: 640px) {
+        .fields {
+          grid-template-columns: 1fr;
+        }
+      }
+      .form-actions {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        position: sticky;
+        bottom: 0;
+        background: linear-gradient(transparent, var(--panel) 30%);
+        padding-top: 12px;
+        flex-wrap: wrap;
+      }
+
+      .img-field {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .img-field .pv {
+        width: 120px;
+        height: 90px;
+        border-radius: 8px;
+        border: 1px dashed var(--line);
+        background: var(--line-2);
+        overflow: hidden;
+        display: grid;
+        place-items: center;
+        color: var(--ink-3);
+        font-size: 0.8rem;
+      }
+      .img-field .pv img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .img-field .ctl {
+        display: grid;
+        gap: 8px;
+        flex: 1;
+        min-width: 200px;
+      }
+      .img-field .btns {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .imgs {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+        gap: 10px;
+      }
+      .imgs .it {
+        position: relative;
+        aspect-ratio: 4/3;
+        border-radius: 8px;
+        overflow: hidden;
+        background: var(--line-2);
+      }
+      .imgs .it img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .imgs .it button {
+        position: absolute;
+        top: 4px;
+        right: 4px;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        border: 0;
+        background: rgba(0, 0, 0, 0.65);
+        color: #fff;
+        cursor: pointer;
+        line-height: 1;
+      }
+      .drop {
+        border: 1.5px dashed var(--line);
+        border-radius: 8px;
+        display: grid;
+        place-items: center;
+        aspect-ratio: 4/3;
+        cursor: pointer;
+        color: var(--ink-3);
+        font-size: 0.85rem;
+        text-align: center;
+        padding: 8px;
+        transition:
+          border-color 150ms ease,
+          background-color 150ms ease;
+      }
+      .drop:hover,
+      .drop.over {
+        border-color: var(--maroon);
+        background: #fbf3f3;
+        color: var(--maroon);
+      }
+
+      .repeat {
+        display: grid;
+        gap: 10px;
+      }
+      .rep-item {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 14px;
+        display: grid;
+        gap: 10px;
+        background: #fff;
+      }
+      .rep-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+      }
+      .rep-head span {
+        font-size: 0.8rem;
+        color: var(--ink-3);
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+      .rep-head div {
+        display: flex;
+        gap: 4px;
+      }
+      .icon-btn {
+        width: 30px;
+        height: 30px;
+        border-radius: 6px;
+        border: 1px solid var(--line);
+        background: #fff;
+        cursor: pointer;
+        display: grid;
+        place-items: center;
+        color: var(--ink-2);
+      }
+      .icon-btn:hover {
+        border-color: var(--ink-3);
+        color: var(--ink);
+      }
+      .rep-fields {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      .rep-fields .full {
+        grid-column: 1 / -1;
+      }
+      @media (max-width: 640px) {
+        .rep-fields {
+          grid-template-columns: 1fr;
+        }
+      }
+      fieldset {
+        border: 0;
+        padding: 0;
+        margin: 0;
+        min-width: 0;
+      }
+      .section-label {
+        grid-column: 1 / -1;
+        font: 700 1.05rem var(--serif);
+        padding-top: 10px;
+        border-top: 1px solid var(--line-2);
+        margin-top: 6px;
+      }
+      .section-label:first-child {
+        border-top: 0;
+        padding-top: 0;
+        margin-top: 0;
+      }
+

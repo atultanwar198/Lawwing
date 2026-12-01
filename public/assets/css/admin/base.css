@@ -1,0 +1,51 @@
+:root {
+        --bg: #f4f1ea;
+        --panel: #fffdf9;
+        --ink: #1b1714;
+        --ink-2: #554c44;
+        --ink-3: #8a7f75;
+        --line: #e2d9c9;
+        --line-2: #eee7da;
+        --maroon: #8b1e2b;
+        --maroon-2: #6e1621;
+        --ok: #2f6b3c;
+        --night: #16120f;
+        --sans:
+          "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        --serif: "Playfair Display", Georgia, serif;
+        --ease: cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 15px/1.5 var(--sans);
+        -webkit-font-smoothing: antialiased;
+        -webkit-tap-highlight-color: transparent;
+      }
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 2px solid var(--maroon);
+        outline-offset: 2px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        margin: 0;
+        line-height: 1.15;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+

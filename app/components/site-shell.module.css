@@ -1,0 +1,20 @@
+.shell {
+  min-height: 100vh;
+  background: #f6f1e7;
+  color: #1b1714;
+  font-family: var(--font-sans);
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 100;
+  padding: 8px 14px;
+  background: #16120f;
+  color: white;
+}
+
+.skip:focus {
+  left: 16px;
+}

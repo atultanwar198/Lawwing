@@ -1,0 +1,164 @@
+.heading {
+  padding: 45px 16px 35px;
+}
+
+.heading > div,
+.body {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.heading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #8b1e2b;
+  text-decoration: none;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.tag,
+.live {
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: #efe7d8;
+  font-size: 0.82rem;
+}
+
+.live {
+  background: #e3efe5;
+  color: #2f6b3c;
+}
+
+.heading h1 {
+  margin: 17px 0 10px;
+  font: 700 clamp(2.4rem, 6vw, 4.4rem)/1.1 var(--font-serif);
+}
+
+.heading p {
+  margin: 0;
+  color: #655b51;
+  font-size: 1.15rem;
+}
+
+.cover {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 45px;
+  margin: 32px 0 70px;
+}
+
+.article {
+  min-width: 0;
+}
+
+.summary {
+  color: #1b1714;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.article h2 {
+  margin: 30px 0 13px;
+  font: 700 1.65rem/1.2 var(--font-serif);
+}
+
+.committees {
+  display: grid;
+  gap: 10px;
+}
+
+.committees article {
+  padding: 15px;
+  border: 1px solid #d9cfbd;
+  border-radius: 7px;
+  background: #fffdf8;
+}
+
+.committees h3 {
+  margin: 0 0 6px;
+  font: 700 1.1rem var(--font-serif);
+}
+
+.committees p {
+  margin: 0;
+  color: #655b51;
+  line-height: 1.55;
+}
+
+.article ul {
+  display: grid;
+  gap: 7px;
+  padding-left: 1.2em;
+  color: #4a423b;
+}
+
+.aside {
+  align-self: start;
+  padding: 20px;
+  border: 1px solid #d9cfbd;
+  border-radius: 9px;
+  background: #fffdf8;
+}
+
+.aside dl {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+}
+
+.aside dl div {
+  padding-bottom: 13px;
+  border-bottom: 1px solid #eee7da;
+}
+
+.aside dt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #7a7067;
+  font-size: 0.83rem;
+}
+
+.aside dd {
+  margin: 4px 0 0;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.aside > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 11px;
+  border-radius: 6px;
+  background: #8b1e2b;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .aside {
+    grid-row: 1;
+  }
+}

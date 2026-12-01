@@ -1,0 +1,16 @@
+.admin {
+  min-height: 100vh;
+}
+
+.adminRoot {
+  min-height: 100vh;
+}
+
+.loading {
+  min-height: 100vh;
+}
+
+.loading svg {
+  width: 30px;
+  height: 30px;
+}

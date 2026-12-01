@@ -1,0 +1,154 @@
+      /* layout */
+      .app {
+        display: grid;
+        grid-template-columns: 240px 1fr;
+        min-height: 100dvh;
+      }
+      .side {
+        background: var(--night);
+        color: #d9d0c4;
+        padding: 20px 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        position: sticky;
+        top: 0;
+        height: 100dvh;
+      }
+      .side .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 4px 8px 20px;
+        color: #fff;
+        text-decoration: none;
+      }
+      .side .brand img {
+        width: 36px;
+      }
+      .side .brand b {
+        font: 700 1.1rem var(--serif);
+      }
+      .side .brand small {
+        display: block;
+        font-size: 0.7rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #9b9086;
+      }
+      .side nav {
+        display: grid;
+        gap: 2px;
+      }
+      .side button.nav {
+        all: unset;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+        color: #d9d0c4;
+        transition:
+          background-color 150ms ease,
+          color 150ms ease;
+      }
+      .side button.nav svg {
+        width: 18px;
+        height: 18px;
+        opacity: 0.8;
+      }
+      .side button.nav[aria-current="true"] {
+        background: #2a231e;
+        color: #fff;
+      }
+      .side button.nav:focus-visible {
+        outline: 2px solid #e9d7b2;
+      }
+      @media (hover: hover) {
+        .side button.nav:hover {
+          background: #221c18;
+          color: #fff;
+        }
+      }
+      .side .count {
+        margin-left: auto;
+        font-size: 0.75rem;
+        color: #8f857b;
+        font-variant-numeric: tabular-nums;
+      }
+      .side .foot {
+        margin-top: auto;
+        display: grid;
+        gap: 6px;
+      }
+      .side .foot a,
+      .side .foot button {
+        all: unset;
+        cursor: pointer;
+        padding: 9px 12px;
+        border-radius: 8px;
+        color: #a99f94;
+        font-size: 0.9rem;
+      }
+      .side .foot a:hover,
+      .side .foot button:hover {
+        color: #fff;
+        background: #221c18;
+      }
+
+      main {
+        padding: 28px clamp(16px, 3vw, 40px) 80px;
+        min-width: 0;
+      }
+      .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 24px;
+        flex-wrap: wrap;
+      }
+      .top h1 {
+        font-size: 1.9rem;
+      }
+      .top p {
+        margin: 4px 0 0;
+        color: var(--ink-3);
+      }
+      .mobile-nav {
+        display: none;
+      }
+
+      @media (max-width: 860px) {
+        .app {
+          grid-template-columns: 1fr;
+        }
+        .side {
+          display: none;
+        }
+        .mobile-nav {
+          display: flex;
+          gap: 6px;
+          overflow-x: auto;
+          padding: 10px 16px;
+          background: var(--night);
+          position: sticky;
+          top: 0;
+          z-index: 10;
+          scrollbar-width: none;
+        }
+        .mobile-nav button {
+          flex: none;
+          border: 0;
+          background: #2a231e;
+          color: #d9d0c4;
+          padding: 8px 14px;
+          border-radius: 999px;
+        }
+        .mobile-nav button[aria-current="true"] {
+          background: #fff;
+          color: var(--ink);
+        }
+      }
+

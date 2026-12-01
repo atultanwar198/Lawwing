@@ -1,0 +1,27 @@
+.groups {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto 70px;
+}
+
+.groups section + section {
+  margin-top: 55px;
+}
+
+.groups h2 {
+  margin: 0 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d9cfbd;
+  font: 700 clamp(1.7rem, 3vw, 2.35rem)/1.2 var(--font-serif);
+}
+
+.people {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 28px 18px;
+}
+
+.empty {
+  padding: 50px;
+  color: #7a7067;
+  text-align: center;
+}

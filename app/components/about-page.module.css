@@ -1,0 +1,147 @@
+.intro,
+.closing {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 48px;
+  align-items: start;
+}
+
+.prose {
+  max-width: 75ch;
+}
+
+.aside {
+  padding: 22px;
+  border: 1px solid #d9cfbd;
+  border-radius: 9px;
+  background: #fffdf8;
+}
+
+.aside img {
+  margin: 0 auto 15px;
+}
+
+.aside dl {
+  display: grid;
+  gap: 15px;
+  margin: 0;
+}
+
+.aside dl div {
+  padding-top: 12px;
+  border-top: 1px solid #eee7da;
+}
+
+.aside dt {
+  margin-bottom: 4px;
+  color: #7a7067;
+  font-size: 0.8rem;
+}
+
+.aside dd {
+  margin: 0;
+  color: #1b1714;
+  font-weight: 600;
+}
+
+.section {
+  width: min(1180px, calc(100% - 32px));
+  margin: 75px auto;
+}
+
+.section h2,
+.closing h2 {
+  margin: 10px 0 24px;
+  font: 700 clamp(1.9rem, 3.6vw, 2.8rem)/1.15 var(--font-serif);
+}
+
+.kicker {
+  color: #8b1e2b;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.objectives {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.objectives article {
+  padding: 20px;
+  border: 1px solid #d9cfbd;
+  border-radius: 8px;
+  background: #fffdf8;
+}
+
+.objectives h3,
+.messageList h3,
+.aside h3 {
+  margin: 0 0 8px;
+  font: 700 1.25rem/1.2 var(--font-serif);
+}
+
+.objectives p {
+  margin: 0;
+  color: #655b51;
+  line-height: 1.6;
+}
+
+.messages {
+  padding: 1px 0;
+  background: #efe7d8;
+}
+
+.messageList {
+  display: grid;
+  gap: 42px;
+}
+
+.messageList article {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 24px;
+}
+
+.messageList img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.role {
+  margin: -4px 0 16px;
+  color: #7a7067;
+}
+
+.closing {
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+
+.closing h2 {
+  margin-bottom: 18px;
+}
+
+@media (max-width: 760px) {
+  .intro,
+  .closing {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .messageList article {
+    grid-template-columns: 90px 1fr;
+    gap: 16px;
+  }
+
+  .messageList img {
+    width: 90px;
+    height: 90px;
+  }
+}

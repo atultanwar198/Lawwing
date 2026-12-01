@@ -1,0 +1,22 @@
+.prose {
+  color: #4a423b;
+  font-size: 1.03rem;
+  line-height: 1.8;
+}
+
+.prose p {
+  margin: 0 0 1.2em;
+}
+
+.prose h3 {
+  margin: 1.4em 0 0.6em;
+  color: #1b1714;
+  font: 700 1.35rem/1.2 var(--font-serif);
+}
+
+.prose ul {
+  display: grid;
+  gap: 7px;
+  margin: 0 0 1.2em;
+  padding-left: 1.3em;
+}

@@ -1,0 +1,111 @@
+      /* controls */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        transition:
+          transform 140ms var(--ease),
+          background-color 140ms ease,
+          border-color 140ms ease;
+        user-select: none;
+        white-space: nowrap;
+      }
+      .btn:active {
+        transform: scale(0.97);
+      }
+      .btn svg {
+        width: 16px;
+        height: 16px;
+      }
+      .btn.primary {
+        background: var(--maroon);
+        border-color: var(--maroon);
+      }
+      .btn.ghost {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line);
+      }
+      .btn.danger {
+        background: transparent;
+        color: var(--maroon);
+        border-color: #e7c6c9;
+      }
+      .btn.sm {
+        padding: 6px 11px;
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+      .btn[disabled] {
+        opacity: 0.55;
+        pointer-events: none;
+      }
+      @media (hover: hover) {
+        .btn:hover {
+          background: var(--maroon-2);
+          border-color: var(--maroon-2);
+          color: #fff;
+        }
+        .btn.ghost:hover {
+          background: var(--line-2);
+          color: var(--ink);
+          border-color: var(--line);
+        }
+        .btn.danger:hover {
+          background: var(--maroon);
+          color: #fff;
+        }
+      }
+
+      .search {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 16px;
+        flex-wrap: wrap;
+      }
+      .search input {
+        flex: 1;
+        min-width: 200px;
+      }
+      input[type="text"],
+      input[type="url"],
+      input[type="email"],
+      input[type="date"],
+      input[type="number"],
+      input[type="password"],
+      select,
+      textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fff;
+        font-size: 16px;
+        transition:
+          border-color 150ms ease,
+          box-shadow 150ms ease;
+      }
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: none;
+        border-color: var(--maroon);
+        box-shadow: 0 0 0 3px rgba(139, 30, 43, 0.12);
+      }
+      textarea {
+        min-height: 110px;
+        resize: vertical;
+        line-height: 1.55;
+      }
+      textarea.tall {
+        min-height: 240px;
+      }
+

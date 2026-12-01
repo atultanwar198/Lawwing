@@ -1,0 +1,30 @@
+.heading {
+  padding: clamp(56px, 8vw, 92px) 16px 38px;
+}
+
+.heading > div {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.heading h1 {
+  margin: 15px 0;
+  font: 700 clamp(2.4rem, 6vw, 4.5rem)/1.08 var(--font-serif);
+  letter-spacing: -0.02em;
+}
+
+.heading p {
+  max-width: 62ch;
+  margin: 0;
+  color: #4a423b;
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+
+.kicker {
+  color: #8b1e2b;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}

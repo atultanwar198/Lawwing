@@ -1,0 +1,244 @@
+[
+  {
+    "id": "the-diplomats-2",
+    "title": "The Diplomats 2.0",
+    "subtitle": "Model United Nations & National Youth Parliament — “Voices to be heard…”",
+    "category": "MUN & YP",
+    "startDate": "2026-04-04",
+    "endDate": "2026-04-05",
+    "venue": "Panjab University, Chandigarh",
+    "cover": "/uploads/diplomats25-audience.jpg",
+    "featured": true,
+    "summary": "The second edition of Law Wing's flagship conference, in collaboration with the PUCSC General Secretary — seven committees, a prize pool of up to ₹2.5 lakh, a prom night and a star night.",
+    "body": "The Diplomats 2.0 has officially collaborated with the Panjab University Campus Student Council (General Secretary). The event is an independent initiative, entirely self-funded by The Diplomats without any financial assistance or grants from Panjab University.\n\nRegistration fee\n- Diplomats Media House: ₹1,799\n- IPL Auction: ₹4,999 per team (3 delegates)\n- Other committees: ₹1,999\n- Last date to register: 25 March 2026. Fee once paid is strictly non-refundable.\n\nAccommodation (2 days) — food, high-quality stay and travel to and from the venue\n- Triple sharing: ₹1,500\n- Double sharing: ₹2,500\n\nWhy Diplomats\n- Prize pool up to ₹2.5 lakh — certificates of merit, trophies, cash prizes and coupons for winners\n- Best Institutional Trophy and Best Campus Ambassador Trophy\n- Participation trophies, certificates and delegate tool kits\n- Expert training sessions and hand-crafted background guides\n- Prom Night and a surprise Star Night at the socials\n- Diplomats Gala — Day 1: Retro Glamour, Day 2: Western Fusion",
+    "committees": [
+      {
+        "name": "Lok Sabha",
+        "desc": "Reviewing India's Electoral System: Constitutional Mandates, Legislative Gaps and Democratic Aspirations (cap of 70)"
+      },
+      {
+        "name": "PB & HR Legislative Meet",
+        "desc": "Reforming State Administrative Structures in Punjab and Haryana: Ensuring Effective Separation of Executive Authority and Administrative Functioning (cap of 55)"
+      },
+      {
+        "name": "UNGA — DISEC",
+        "desc": "Addressing the Escalation of Armed Conflicts Resulting from Extra-Territorial Military Interventions and their Impact on Global Peace (cap of 70)"
+      },
+      {
+        "name": "UNHRC",
+        "desc": "Examining the Human Rights Consequences of Democratic Backsliding and Weakening of Constitutional Institutions (cap of 65)"
+      },
+      {
+        "name": "Diplomats Media House",
+        "desc": "Journalists (max 25), Photographers (max 25), Influencers — Reeler / Memer (cap of 15)"
+      },
+      {
+        "name": "Ministry of Magic",
+        "desc": "Reviewing the 1994 Triwizard Tournament: Accountability for Loss of Life, Student Endangerment, and the Need for Structural Reforms in Inter-School Magical Competitions (cap of 60, school students only)"
+      },
+      {
+        "name": "IPL Auction Committee",
+        "desc": "Teams strategize, bid and build champions — sports management, economics and decision-making under pressure (cap of 5 per team)"
+      }
+    ],
+    "highlights": [
+      "Opening ceremony, three committee sessions and Prom Night & DJ on Day 1",
+      "Three more committee sessions, closing & award ceremony and Star Night on Day 2"
+    ],
+    "registerUrl": "https://linktr.ee/thediplomatsmun",
+    "gallery": []
+  },
+  {
+    "id": "samvidhan-samriti-2025",
+    "title": "Samvidhan Samriti",
+    "subtitle": "Constituent Assembly Debate Competition",
+    "category": "Debate",
+    "startDate": "2025-11-22",
+    "endDate": "",
+    "venue": "Chandigarh",
+    "cover": "/uploads/samvidhan25-debate.jpg",
+    "featured": false,
+    "summary": "A contemporary simulation of the Constituent Assembly of India, reimagined within today's political, legal and social landscape.",
+    "body": "The Constituent Assembly Debate under Samvidhan Samriti brought together participants as modern-day legislators, ministers and thought leaders, entrusted with revisiting foundational constitutional principles through a distinctly 21st-century lens.\n\nWhile rooted in the ideals that shaped the Indian Constitution, the committee moved beyond historical replication to engage with present-day realities — governance, judicial accountability and democratic reform — asking how the framers might have responded to the challenges of modern India.\n\nDelegates represented their assigned leaders and portfolios with authenticity, engaging in rigorous constitutional debate, critical analysis and collaborative decision-making. Samvidhan Samriti offered a rare opportunity to rethink constitutional ideals for a new era — through dialogue, dissent and collective vision.",
+    "committees": [],
+    "highlights": [],
+    "registerUrl": "",
+    "gallery": [
+      "/uploads/samvidhan25-speaker.jpg",
+      "/uploads/samvidhan25-hall.jpg",
+      "/uploads/samvidhan25-winners.jpg"
+    ]
+  },
+  {
+    "id": "awaaz-devbhoomi-2025",
+    "title": "Awaaz Devbhoomi",
+    "subtitle": "MUN & YP — collaboration",
+    "category": "Collaboration",
+    "startDate": "2025-11-01",
+    "endDate": "2025-11-02",
+    "venue": "JBIT University, Dehradun",
+    "cover": "/uploads/collab-awaaz-devbhoomi.jpg",
+    "featured": false,
+    "summary": "Law Wing collaborated on Awaaz — The Devbhoomi Model UN & National Youth Parliament at JBIT University, Dehradun.",
+    "body": "",
+    "committees": [],
+    "highlights": [],
+    "registerUrl": "",
+    "gallery": []
+  },
+  {
+    "id": "vakta-2025",
+    "title": "VAKTA",
+    "subtitle": "Declamation Competition",
+    "category": "Declamation",
+    "startDate": "2025-09-18",
+    "endDate": "",
+    "venue": "Chandigarh",
+    "cover": "/uploads/vakta25-hall.jpg",
+    "featured": false,
+    "summary": "Young orators from 12+ institutions on “Living in the Age of Algorithms: AI & the Future of Human Responsibility.”",
+    "body": "VAKTA emerged as a dynamic and intellectually stimulating platform for young orators to articulate their ideas on contemporary issues of national and global relevance. Participants deliberated on the theme “Living in the Age of Algorithms: AI & the Future of Human Responsibility”, examining the ethical, social and legal implications of artificial intelligence.\n\nThe one-day event saw enthusiastic participation from students representing over 12 institutions. With a strong emphasis on content, clarity and delivery, VAKTA proved to be a celebration of eloquence, critical reasoning and informed expression — reaffirming Law Wing's commitment to nurturing confident communicators and socially conscious leaders.",
+    "committees": [],
+    "highlights": [],
+    "registerUrl": "",
+    "gallery": [
+      "/uploads/vakta25-room.jpg",
+      "/uploads/vakta25-judges.jpg",
+      "/uploads/vakta25-group.jpg"
+    ]
+  },
+  {
+    "id": "agnishastra-2025",
+    "title": "Agnishastra",
+    "subtitle": "MUN & YP — “Where diplomacy meets fire” — collaboration",
+    "category": "Collaboration",
+    "startDate": "2025-07-05",
+    "endDate": "2025-07-06",
+    "venue": "Kingston Imperial Institute, Dehradun",
+    "cover": "/uploads/collab-agnishastra.jpg",
+    "featured": false,
+    "summary": "Law Wing collaborated on Agnishastra MUN & YP at Kingston Imperial Institute, Dehradun.",
+    "body": "",
+    "committees": [],
+    "highlights": [],
+    "registerUrl": "",
+    "gallery": []
+  },
+  {
+    "id": "pu-mun-2025",
+    "title": "PU MUN — Echoes of the Diplomats",
+    "subtitle": "MUN & YP",
+    "category": "MUN & YP",
+    "startDate": "2025-03-22",
+    "endDate": "2025-03-23",
+    "venue": "Panjab University, Chandigarh",
+    "cover": "/uploads/pumun25-group.jpg",
+    "featured": false,
+    "summary": "Five committees on counter-terror financing, religious violence, the Places of Worship Act and India's reservation policy.",
+    "body": "PU MUN carried the spirit of The Diplomats forward with five committees and a full International Press team of journalists, photographers and caricature artists.",
+    "committees": [
+      {
+        "name": "UNGA",
+        "desc": "Global counter-terrorism strategy, with emphasis on disrupting the financial channels that fuel terrorism."
+      },
+      {
+        "name": "UNHRC",
+        "desc": "Religious violence and associated human rights violations, focusing on the situations in Bangladesh and China."
+      },
+      {
+        "name": "Lok Sabha",
+        "desc": "A critical re-examination of the Places of Worship (Special Provisions) Act, 1991."
+      },
+      {
+        "name": "AIPPM",
+        "desc": "The future of India's reservation policy — sub-classification within SC/ST, the creamy layer and a caste-based census."
+      },
+      {
+        "name": "International Press",
+        "desc": "Real-time coverage, interviews, photography and caricature — the creative and analytical lens of PUMUN."
+      }
+    ],
+    "highlights": [],
+    "registerUrl": "",
+    "gallery": [
+      "/uploads/pumun25-unga.jpg",
+      "/uploads/pumun25-unhrc.jpg",
+      "/uploads/pumun25-loksabha.jpg",
+      "/uploads/pumun25-aippm.jpg",
+      "/uploads/pumun25-felicitation.jpg",
+      "/uploads/pumun25-placards.jpg"
+    ]
+  },
+  {
+    "id": "the-diplomats-2025",
+    "title": "The Diplomats",
+    "subtitle": "MUN & YP — “Voices to be heard” (1st edition)",
+    "category": "MUN & YP",
+    "startDate": "2025-02-15",
+    "endDate": "2025-02-16",
+    "venue": "Chandigarh",
+    "cover": "/uploads/diplomats25-unhrc.jpg",
+    "featured": false,
+    "summary": "The first edition: six committees, chief guests Shri Manish Tewari (MP, Chandigarh) and Mr. Keshav Hingonia (IAS), cultural performances and a star night.",
+    "body": "The first edition of The Diplomats brought delegates from across institutions together for two days of committee sessions, cultural performances and a Star Night at the socials.",
+    "committees": [
+      {
+        "name": "UNGA",
+        "desc": "Assessing the global journey toward the Sustainable Development Goals — equity, accountability and multilateral cooperation."
+      },
+      {
+        "name": "UNHRC",
+        "desc": "Ethical challenges posed by artificial intelligence and its potential to perpetuate systemic discrimination and bias."
+      },
+      {
+        "name": "Lok Sabha",
+        "desc": "The Waqf (Amendment) Bill, 2024 — its legal, social and constitutional implications."
+      },
+      {
+        "name": "Punjab & Haryana Legislative Meet",
+        "desc": "Centralisation of Panjab University and the long-standing SYL canal dispute."
+      },
+      {
+        "name": "AIPPM",
+        "desc": "Sub-categorisation within reservation and recognition of LGBTQIA+ rights under the Special Marriage Act."
+      },
+      {
+        "name": "The Press",
+        "desc": "International Press and Hindustan Press teams covering debates, interviews and editorials."
+      }
+    ],
+    "highlights": [
+      "Chief Guest: Shri Manish Tewari, Member of Parliament (Chandigarh)",
+      "Chief Guest: Mr. Keshav Hingonia (IAS), Special Secretary Social Welfare",
+      "Array of cultural performances",
+      "Star Night at the socials"
+    ],
+    "registerUrl": "",
+    "gallery": [
+      "/uploads/diplomats25-manish-tewari.jpg",
+      "/uploads/diplomats25-keshav-hingonia.jpg",
+      "/uploads/diplomats25-unga.jpg",
+      "/uploads/diplomats25-loksabha.jpg",
+      "/uploads/diplomats25-aippm.jpg",
+      "/uploads/diplomats25-cultural.jpg",
+      "/uploads/diplomats25-star-night.jpg"
+    ]
+  },
+  {
+    "id": "prayaas",
+    "title": "PRAYAAS",
+    "subtitle": "Law Wing's flagship Constitutional Law Quiz Series",
+    "category": "Quiz",
+    "startDate": "",
+    "endDate": "",
+    "venue": "Online",
+    "cover": "/uploads/diplomats25-panel.jpg",
+    "featured": false,
+    "summary": "Five online editions with participation from 25+ universities across India.",
+    "body": "At Law Wing, we believe that learning should challenge, inspire and elevate. With that vision, we launched PRAYAAS — our flagship Constitutional Law Quiz Series — aimed at fostering a deeper understanding of India's foundational legal framework among students across the nation.\n\nOver five successful online editions, PRAYAAS has grown into a recognized platform for legal excellence, with participation from 25+ universities across India. Winners have been awarded cash prizes and trophies, and each edition has witnessed increasing participation, energy and enthusiasm.",
+    "committees": [],
+    "highlights": [],
+    "registerUrl": "",
+    "gallery": []
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "name": "Law Wing",
+  "shortName": "Law Wing",
+  "registered": "Lawwing (Regd.)",
+  "tagline": "Where young minds learn to make the law their language of change.",
+  "heroKicker": "Student-led · Registered · Chandigarh",
+  "about": "Law Wing is a registered student-led initiative committed to fostering legal consciousness, political literacy and participative leadership among youth through platforms like Quiz, Debates, Model United Nations (MUN) and Youth Parliament (YP). We strive to provide students with immersive experiences that promote a deeper understanding of national and international governance frameworks, legal systems, and socio-political issues.\n\nAt Law Wing, our vision is to bridge the gap between academic knowledge and real-world application by simulating parliamentary and diplomatic procedures. These structured engagements serve as tools to develop participants' public speaking, research, negotiation, and legal reasoning skills.",
+  "vision": "At Law Wing, we envision building a dynamic community of young legal minds who don't just learn the law but use it to lead, question and create impact. Our aim is to continue expanding access to legal knowledge, promoting civic engagement and empowering students through dialogue, research and meaningful opportunities.\n\nAs we grow, we remain committed to inclusivity, innovation and integrity — shaping the future of legal education, one step at a time. The journey has just begun — and the future belongs to those who dare to make the law their language of change.",
+  "objectives": [
+    {
+      "title": "Legal discourse & democratic dialogue",
+      "text": "An inclusive space for participants to engage in contemporary legal and political debates, nurturing analytical thinking and effective communication through structured committee formats."
+    },
+    {
+      "title": "Legal awareness & understanding",
+      "text": "Introducing students to the functioning of Indian legislative bodies and international institutions, with a focus on human rights, constitutional law, public policy and global governance."
+    },
+    {
+      "title": "A community of future leaders",
+      "text": "Bringing together law students, political science enthusiasts, aspiring bureaucrats and youth leaders, and encouraging leadership and teamwork through inter-collegiate and inter-school conferences."
+    },
+    {
+      "title": "Capacity-building resources",
+      "text": "Training workshops that equip participants with procedural knowledge of MUNs and YPs, plus curated study materials, mentorship and guided content for effective participation."
+    }
+  ],
+  "stats": [
+    {
+      "value": "5",
+      "label": "PRAYAAS quiz editions"
+    },
+    {
+      "value": "25+",
+      "label": "Universities in PRAYAAS"
+    },
+    {
+      "value": "₹2.5L",
+      "label": "Prize pool, The Diplomats 2.0"
+    },
+    {
+      "value": "8",
+      "label": "Events & collaborations in 2025–26"
+    }
+  ],
+  "messages": [
+    {
+      "name": "Mr. Dev Choudhary",
+      "role": "Founder & CEO, Law Wing",
+      "photo": "/uploads/member-dev-choudhary.jpg",
+      "text": "At Law Wing, we began with a simple idea — to create a space where young minds could engage with the law not just as a subject, but as a powerful tool for change.\n\nThis journey has been built on passion, purpose, and the belief that students can lead with impact when given the right platform. Every event we've hosted, every post we've shared and every step we've taken reflects our commitment to learning, leadership and legal empowerment.\n\nLaw Wing is more than an organization — it's a movement driven by voices like yours. And this is just the beginning. Let's continue to grow, inspire, and lead — together."
+    },
+    {
+      "name": "Sagar Jain",
+      "role": "President, The Diplomats 2.0 · MD & CLO, Lawwing (Regd.)",
+      "photo": "/uploads/member-sagar-jain.jpg",
+      "text": "My vision is to cultivate an environment that is fundamentally inclusive and filled with a positive spirit because I believe that the study of law and diplomacy should be a source of joy rather than stress.\n\nWe are all perpetual students in the vast field of law and governance so it is crucial that we remain humble and open to learning from every delegate and participant. The goal is to strip away the intimidation often associated with legal debates and replace it with a genuine fun and collaborative atmosphere where questions are encouraged.\n\nLet us approach every session with the humility to listen and the courage to learn together in a space that belongs to us all!"
+    },
+    {
+      "name": "Dev",
+      "role": "Secretary General, The Diplomats 2.0",
+      "photo": "/uploads/member-dev-choudhary.jpg",
+      "text": "The world is not shaped by those who stay silent, but by those who find the courage to speak when the room is quiet.\n\nAt Law Wing, our vision transcends the four walls of a committee room. We aim to ignite a flame of diplomacy that burns long after the final gavel falls. Here, your words are your weapons, and your empathy is your greatest strength. I challenge you to debate with fire, listen with humility and lead with grace.\n\nThe podium is yours. The future is listening. Let us craft a legacy that echoes."
+    }
+  ],
+  "teamGroups": [
+    "Board of Directors — Law Wing",
+    "Secretariat — The Diplomats 2.0"
+  ],
+  "contact": {
+    "emails": [
+      {
+        "label": "Law Wing",
+        "value": "lawwingofficial@gmail.com"
+      },
+      {
+        "label": "Law Wing (online)",
+        "value": "lawwingonline@gmail.com"
+      },
+      {
+        "label": "The Diplomats MUN",
+        "value": "thediplomats.mun@gmail.com"
+      }
+    ],
+    "phones": [
+      {
+        "label": "President, Law Wing",
+        "value": "+91 98550 10473"
+      },
+      {
+        "label": "Executive Director, Law Wing",
+        "value": "+91 70094 57113"
+      },
+      {
+        "label": "President, The Diplomats",
+        "value": "+91 98773 62640"
+      },
+      {
+        "label": "Secretary General, The Diplomats",
+        "value": "+91 99916 51071"
+      }
+    ],
+    "address": "Panjab University, Sector 14, Chandigarh"
+  },
+  "social": [
+    {
+      "label": "Instagram · Law Wing",
+      "handle": "@lawwing__",
+      "url": "https://www.instagram.com/lawwing__/"
+    },
+    {
+      "label": "Instagram · The Diplomats",
+      "handle": "@the.diplomats",
+      "url": "https://www.instagram.com/the.diplomats/"
+    },
+    {
+      "label": "Linktree · The Diplomats",
+      "handle": "thediplomatsmun",
+      "url": "https://linktr.ee/thediplomatsmun"
+    },
+    {
+      "label": "More about Lawwing",
+      "handle": "Google Drive",
+      "url": "https://drive.google.com/drive/folders/1Afh_IIFbkL7tA_AduA7qEeJZjpD17HJb?usp=sharing"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Panjab University Campus Student Council (General Secretary)",
+      "note": "Official collaborator, The Diplomats 2.0"
+    },
+    {
+      "name": "University of Oxford",
+      "note": "Logo featured on The Diplomats 2.0 brochure"
+    }
+  ],
+  "thanks": [
+    {
+      "name": "Prof. Renu Vig",
+      "role": "Vice Chancellor, Panjab University"
+    },
+    {
+      "name": "Dr. Namita Gupta",
+      "role": "Dean of Students' Welfare, Panjab University"
+    },
+    {
+      "name": "Dr. Yogesh Kumar Rawal",
+      "role": "Dean of Students' Welfare, Panjab University"
+    },
+    {
+      "name": "Mr. Abhishek Dagar",
+      "role": "General Secretary, PU Campus Student Council"
+    }
+  ]
+}

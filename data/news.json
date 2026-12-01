@@ -1,0 +1,52 @@
+[
+  {
+    "id": "newsletter-2025",
+    "title": "Law Wing Newsletter 2025: a year of debate, diplomacy and declamation",
+    "date": "2025-12-01",
+    "category": "Announcement",
+    "cover": "/uploads/diplomats25-chief-guest-crowd.jpg",
+    "excerpt": "From The Diplomats to Samvidhan Samriti — our 2025 newsletter takes you through the journey of Law Wing.",
+    "body": "Our 2025 newsletter looks back on a full year: the first edition of The Diplomats, PU MUN — Echoes of the Diplomats, VAKTA, Samvidhan Samriti, five editions of PRAYAAS and collaborations with Agnishastra and Awaaz Devbhoomi in Dehradun.\n\nThank you to every delegate, judge and volunteer who made it possible.",
+    "published": true
+  },
+  {
+    "id": "samvidhan-samriti-recap",
+    "title": "Samvidhan Samriti reimagines the Constituent Assembly for modern India",
+    "date": "2025-11-22",
+    "category": "Event recap",
+    "cover": "/uploads/samvidhan25-hall.jpg",
+    "excerpt": "Delegates stepped into the roles of legislators and ministers to revisit constitutional principles through a 21st-century lens.",
+    "body": "Samvidhan Samriti, our Constituent Assembly Debate Competition, asked participants how the framers might have responded to the complex challenges of modern India — from judicial accountability to democratic reform.\n\nCongratulations to all winners and participants.",
+    "published": true
+  },
+  {
+    "id": "awaaz-devbhoomi",
+    "title": "Law Wing collaborates with Awaaz Devbhoomi at JBIT University",
+    "date": "2025-11-01",
+    "category": "Collaboration",
+    "cover": "/uploads/collab-awaaz-devbhoomi.jpg",
+    "excerpt": "MUN & YP in Dehradun, 1–2 November 2025.",
+    "body": "Law Wing was proud to collaborate with Awaaz — The Devbhoomi Model UN & National Youth Parliament at JBIT University, Dehradun on 1st and 2nd November 2025.",
+    "published": true
+  },
+  {
+    "id": "vakta-recap",
+    "title": "VAKTA: 12+ institutions debate the age of algorithms",
+    "date": "2025-09-18",
+    "category": "Event recap",
+    "cover": "/uploads/vakta25-group.jpg",
+    "excerpt": "Our declamation competition on AI and the future of human responsibility.",
+    "body": "Speakers critically examined the ethical, social and legal implications of artificial intelligence under the theme “Living in the Age of Algorithms: AI & the Future of Human Responsibility.”",
+    "published": true
+  },
+  {
+    "id": "pu-mun-recap",
+    "title": "PU MUN — Echoes of the Diplomats concludes at Panjab University",
+    "date": "2025-03-23",
+    "category": "Event recap",
+    "cover": "/uploads/pumun25-placards.jpg",
+    "excerpt": "Five committees, one International Press and two days of intense debate.",
+    "body": "From counter-terror financing in the UNGA to the Places of Worship Act in the Lok Sabha, PU MUN delegates brought policy-driven, constitutional arguments to every session.",
+    "published": true
+  }
+]

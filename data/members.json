@@ -1,0 +1,132 @@
+[
+  {
+    "id": "dev-choudhary",
+    "name": "Mr. Dev Choudhary",
+    "role": "Founder & CEO",
+    "group": "Board of Directors — Law Wing",
+    "photo": "/uploads/member-dev-choudhary.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 1
+  },
+  {
+    "id": "sagar-jain",
+    "name": "Mr. Sagar Jain",
+    "role": "Managing Director & Chief Legal Officer",
+    "group": "Board of Directors — Law Wing",
+    "photo": "/uploads/member-sagar-jain.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 2
+  },
+  {
+    "id": "shuchi",
+    "name": "Ms. Shuchi",
+    "role": "Executive Director",
+    "group": "Board of Directors — Law Wing",
+    "photo": "/uploads/member-shuchi.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 3
+  },
+  {
+    "id": "anjali-navraj",
+    "name": "Ms. Anjali Navraj",
+    "role": "President",
+    "group": "Board of Directors — Law Wing",
+    "photo": "/uploads/member-anjali-navraj.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 4
+  },
+  {
+    "id": "tarushi",
+    "name": "Ms. Tarushi",
+    "role": "General Secretary",
+    "group": "Board of Directors — Law Wing",
+    "photo": "/uploads/member-tarushi.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 5
+  },
+  {
+    "id": "sagar-jain-dip",
+    "name": "Sagar Jain",
+    "role": "President",
+    "group": "Secretariat — The Diplomats 2.0",
+    "photo": "/uploads/member-sagar-jain.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 6
+  },
+  {
+    "id": "dev-dip",
+    "name": "Dev",
+    "role": "Secretary General",
+    "group": "Secretariat — The Diplomats 2.0",
+    "photo": "/uploads/member-dev-choudhary.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 7
+  },
+  {
+    "id": "tarushi-dip",
+    "name": "Tarushi",
+    "role": "Vice President",
+    "group": "Secretariat — The Diplomats 2.0",
+    "photo": "/uploads/member-tarushi.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 8
+  },
+  {
+    "id": "shuchi-dip",
+    "name": "Shuchi",
+    "role": "Director General",
+    "group": "Secretariat — The Diplomats 2.0",
+    "photo": "/uploads/member-shuchi.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 9
+  },
+  {
+    "id": "anjali-navraj-dip",
+    "name": "Anjali Navraj",
+    "role": "Deputy Secretary General",
+    "group": "Secretariat — The Diplomats 2.0",
+    "photo": "/uploads/member-anjali-navraj.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 10
+  },
+  {
+    "id": "nancy-saini",
+    "name": "Nancy Saini",
+    "role": "Convener",
+    "group": "Secretariat — The Diplomats 2.0",
+    "photo": "/uploads/member-nancy-saini.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 11
+  },
+  {
+    "id": "nabiha-ansari",
+    "name": "Nabiha Ansari",
+    "role": "Co-Convener",
+    "group": "Secretariat — The Diplomats 2.0",
+    "photo": "/uploads/member-nabiha-ansari.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 12
+  },
+  {
+    "id": "garisha",
+    "name": "Garisha",
+    "role": "Chief of Staff",
+    "group": "Secretariat — The Diplomats 2.0",
+    "photo": "/uploads/member-garisha.jpg",
+    "bio": "",
+    "instagram": "",
+    "order": 13
+  }
+]
