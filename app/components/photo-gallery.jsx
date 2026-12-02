@@ -31,14 +31,26 @@ export default function PhotoGallery({ images, showAlbums = false }) {
               key={item}
               type="button"
               aria-pressed={album === item}
-              onClick={() => setAlbum(item)}
+              onClick={() => {
+                setAlbum(item);
+                setSelected(null);
+              }}
             >
               {item}
             </button>
           ))}
         </div>
       )}
-      <div className={styles.grid}>
+      {showAlbums && (
+        <p className={styles.photoCount} aria-live="polite">
+          <strong>{String(visibleImages.length).padStart(2, "0")}</strong>{" "}
+          {visibleImages.length === 1 ? "photograph" : "photographs"}
+        </p>
+      )}
+      <div
+        className={`${styles.grid} ${showAlbums ? styles.archiveGrid : styles.eventGrid}`}
+        id={showAlbums ? "gallery-grid" : undefined}
+      >
         {visibleImages.map((item, index) => (
           <button
             type="button"
@@ -79,6 +91,7 @@ export default function PhotoGallery({ images, showAlbums = false }) {
             className={styles.close}
             onClick={() => setSelected(null)}
             aria-label="Close photo"
+            autoFocus
           >
             <X />
           </button>

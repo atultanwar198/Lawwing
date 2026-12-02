@@ -1,10 +1,15 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, MoveRight } from "lucide-react";
+import {
+  ArrowRight,
+  CalendarDays,
+  MapPin,
+  MoveRight,
+} from "lucide-react";
 import EventCard from "./event-card";
 import NewsCard from "./news-card";
 import PersonCard from "./person-card";
-import { isUpcoming, sortEvents } from "./content";
+import { formatRange, isUpcoming, sortEvents } from "./content";
 import styles from "./home-page.module.css";
 
 export default function HomePage({ site, events, news, members }) {
@@ -99,14 +104,56 @@ export default function HomePage({ site, events, news, members }) {
         <section className={styles.section}>
           <div className={styles.sectionHeading}>
             <div>
-              <span className={styles.kicker}>Flagship conference</span>
-              <h2>{featured.title}</h2>
+              <span className={styles.kicker}>At the heart of what we do</span>
+              <h2>Featured event</h2>
             </div>
             <Link href="/events">
               All events <MoveRight size={17} />
             </Link>
           </div>
-          <EventCard event={featured} />
+          <Link
+            className={styles.featuredCard}
+            href={`/event?id=${encodeURIComponent(featured.id)}`}
+          >
+            <div className={styles.featuredImage}>
+              {featured.cover ? (
+                <Image
+                  src={featured.cover}
+                  alt=""
+                  fill
+                  sizes="(max-width: 700px) 100vw, 55vw"
+                  unoptimized
+                />
+              ) : (
+                <CalendarDays size={38} aria-hidden="true" />
+              )}
+              <span>LAW WING · IN ACTION</span>
+            </div>
+            <div className={styles.featuredContent}>
+              <span className={styles.featuredTag}>
+                {isUpcoming(featured)
+                  ? "Coming up"
+                  : featured.category || "Featured event"}
+              </span>
+              <h3>{featured.title}</h3>
+              <p>{featured.summary}</p>
+              <div className={styles.featuredMeta}>
+                <span>
+                  <CalendarDays size={16} aria-hidden="true" />
+                  {formatRange(featured.startDate, featured.endDate)}
+                </span>
+                {featured.venue && (
+                  <span>
+                    <MapPin size={16} aria-hidden="true" />
+                    {featured.venue}
+                  </span>
+                )}
+              </div>
+              <span className={styles.featuredLink}>
+                Explore event <ArrowRight size={17} aria-hidden="true" />
+              </span>
+            </div>
+          </Link>
         </section>
       )}
 
@@ -122,7 +169,7 @@ export default function HomePage({ site, events, news, members }) {
             Full calendar <MoveRight size={17} />
           </Link>
         </div>
-        <div className={styles.stack}>
+        <div className={styles.eventGrid}>
           {recentEvents.map((event) => (
             <EventCard key={event.id} event={event} />
           ))}
@@ -132,7 +179,7 @@ export default function HomePage({ site, events, news, members }) {
         </div>
       </section>
 
-      <section className={styles.section}>
+      <section className={`${styles.section} ${styles.objectivesSection}`}>
         <div className={styles.sectionHeading}>
           <div>
             <span className={styles.kicker}>What we do</span>
@@ -152,7 +199,7 @@ export default function HomePage({ site, events, news, members }) {
 
       {message && (
         <section className={styles.message}>
-          <div>
+          <div className={styles.messageInner}>
             {message.photo && (
               <Image
                 src={message.photo}
@@ -185,10 +232,30 @@ export default function HomePage({ site, events, news, members }) {
             All news <MoveRight size={17} />
           </Link>
         </div>
-        <div className={styles.cards}>
-          {posts.map((article) => (
-            <NewsCard key={article.id} article={article} />
-          ))}
+        <div className={styles.newsGrid}>
+          {posts[0] && (
+            <NewsCard
+              article={posts[0]}
+              featured
+              homeLead
+              newsroom
+            />
+          )}
+          {posts.length > 1 && (
+            <div className={styles.newsList}>
+              {posts.slice(1).map((article) => (
+                <NewsCard
+                  key={article.id}
+                  article={article}
+                  compact
+                  newsroom
+                />
+              ))}
+            </div>
+          )}
+          {!posts.length && (
+            <p className={styles.empty}>No news has been published yet.</p>
+          )}
         </div>
       </section>
 

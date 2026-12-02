@@ -7,7 +7,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint app lib"
+    "lint": "eslint app lib",
+    "supabase:migrate": "node scripts/migrate-json-to-supabase.js"
   },
   "engines": {
     "node": ">=20.9.0"
@@ -17,6 +18,8 @@
     "@fortawesome/free-brands-svg-icons": "^6.7.2",
     "@fortawesome/free-solid-svg-icons": "^6.7.2",
     "@fortawesome/react-fontawesome": "^3.5.0",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
     "lucide-react": "^0.468.0",
     "next": "^16.4.6",
     "react": "^19.0.0",

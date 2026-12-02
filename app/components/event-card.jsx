@@ -16,7 +16,7 @@ export default function EventCard({ event }) {
             src={event.cover}
             alt=""
             fill
-            sizes="(max-width: 600px) 100vw, 190px"
+            sizes="(max-width: 640px) 100vw, (max-width: 950px) 50vw, 33vw"
             unoptimized
           />
         ) : (

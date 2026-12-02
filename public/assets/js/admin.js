@@ -1,4 +1,4 @@
-// Law Wing — admin panel. Talks to /api; all content is saved to /data/*.json on the server.
+// Law Wing — admin panel. Talks to /api; content and uploads are stored in Supabase.
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (s) =>

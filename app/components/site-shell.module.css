@@ -18,3 +18,9 @@
 .skip:focus {
   left: 16px;
 }
+
+@media (max-width: 1000px) {
+  .shell {
+    padding-bottom: 88px;
+  }
+}
