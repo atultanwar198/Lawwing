@@ -13,6 +13,13 @@ import { formatRange, isUpcoming, sortEvents } from "./content";
 import styles from "./home-page.module.css";
 
 export default function HomePage({ site, events, news, members }) {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  if (!supabaseUrl) {
+    throw new Error("NEXT_PUBLIC_SUPABASE_URL is required to load Home images");
+  }
+  const storageUploads = `${
+    supabaseUrl.replace(/\/+$/, "")
+  }/storage/v1/object/public/lawwing-public/uploads`;
   const sortedEvents = sortEvents(events);
   const upcoming = sortedEvents.filter(isUpcoming).reverse();
   const featured = events.find((event) => event.featured) || sortedEvents[0];
@@ -60,7 +67,7 @@ export default function HomePage({ site, events, news, members }) {
           <div className={styles.heroImages}>
             <Image
               className={styles.mainImage}
-              src="/uploads/diplomats25-chief-guest-crowd.jpg"
+              src={`${storageUploads}/diplomats25-chief-guest-crowd.jpg`}
               alt="Delegates with the chief guest at The Diplomats"
               width={900}
               height={700}
@@ -69,7 +76,7 @@ export default function HomePage({ site, events, news, members }) {
             />
             <Image
               className={styles.sideImage}
-              src="/uploads/diplomats25-unhrc.jpg"
+              src={`${storageUploads}/diplomats25-unhrc.jpg`}
               alt="A delegate raises her placard in the UNHRC committee"
               width={520}
               height={320}
