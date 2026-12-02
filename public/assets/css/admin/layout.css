@@ -4,6 +4,9 @@
         grid-template-columns: 240px 1fr;
         min-height: 100dvh;
       }
+      .admin-main {
+        min-width: 0;
+      }
       .side {
         background: var(--night);
         color: #d9d0c4;

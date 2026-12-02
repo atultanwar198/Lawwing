@@ -25,6 +25,7 @@ export default function AdminPage() {
     );
     const script = document.createElement("script");
     script.src = "/assets/js/admin.js";
+    script.type = "module";
     script.defer = true;
     document.body.append(script);
 

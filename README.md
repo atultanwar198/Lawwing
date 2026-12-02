@@ -41,6 +41,8 @@ app/api/              JSON API route
 app/uploads/          Legacy local image-serving route
 lib/server/           Supabase content, session, and API helpers
 public/assets/        Brand images and admin editor assets
+public/assets/js/admin/ Admin API, data schemas, form tools, and section views
+public/assets/css/admin/ Admin styles split by dashboard, collections, editor, and settings
 data/                 JSON content and uploads used by the one-time migration
 supabase/             Database and Storage schema
 scripts/              JSON and image migration utility

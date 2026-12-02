@@ -3,6 +3,9 @@
 @import './admin/layout.css';
 @import './admin/controls.css';
 @import './admin/lists.css';
-@import './admin/dashboard.css';
 @import './admin/forms.css';
 @import './admin/feedback.css';
+@import './admin/dashboard.css';
+@import './admin/collections.css';
+@import './admin/editor.css';
+@import './admin/site-info.css';
